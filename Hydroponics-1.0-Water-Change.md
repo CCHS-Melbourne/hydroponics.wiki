@@ -6,7 +6,7 @@ The nutrient solution needs to be changed every 2 weeks. Over time nutrients wil
 
 Turn off the pump.
 
-Tilt top rack forward and to the side to drain as much water as is reasonable from the tube into lower rack.
+Tilt top rack forward and to the side to drain as much water as is reasonable from the tube into lower rack. You can also use a siphon tube to drain all remaining water.
 
 Remove lower tube drain extension from the outlet of the lower rack.
 
