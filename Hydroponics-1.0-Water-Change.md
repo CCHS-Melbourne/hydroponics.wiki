@@ -1,7 +1,6 @@
 ## Water change procedure
 
-The nutrient solution needs to be changed every 3-4 weeks. Over time nutrients will be removed from the solution it will slowly become more acidic. We recommend testing nutrient concentraion and pH levels a few times a week just to gather data that can be used to understand what is happening. 
-
+The nutrient solution needs to be changed every 2 weeks. Over time nutrients will be removed from the solution it will slowly become more acidic. We recommend testing nutrient concentration and pH levels a few times a week just to gather data that can be used to understand what is happening. Depending on what plants are being grown and at what stage of growth they are in, circumstances may change.
 
 ## Emptying the water
 
