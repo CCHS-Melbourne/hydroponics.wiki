@@ -14,3 +14,4 @@ Different plants fare better or worse depending on the nutrient concentration an
 
 ### Chlorophyll Absorption Spectrum
 
+![Chlorophyll A-B absorption](https://github.com/CCHS-Melbourne/hydroponics/blob/master/Chlorophyll%20A-B%20absorption.png?raw=true)
