@@ -17,7 +17,7 @@ Different plants fare better or worse depending on the nutrient concentration an
 ![Chlorophyll A-B absorption](https://github.com/CCHS-Melbourne/hydroponics/blob/master/Chlorophyll%20A-B%20absorption.png?raw=true)
 
 Chlorophyll absorbs light most effectively in two narrow bands of the light spectrum. Specifically, at ~430nm (blue) and ~670nm (red) wavelengths. These frequencies are about 30nm lower than the blue of RGB and 30nm higher than the red of RGB. 
-This difference is enough to make RGB lighting completely ineffective. The lights in the hydroponic rig contain a combination of LEDs engineered to emit specifically at the 430nm and 670nm frequencies where plants absorb most efficiently.
+This difference is enough to make RGB lighting completely inappropriate for our purposes. The lights in the hydroponic rig contain a combination of LEDs engineered to emit specifically at the 430nm and 670nm frequencies where plants absorb most efficiently.
 
 Here is a [fantastic paper by NASA](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20170010694.pdf) outlining an experiment testing the efficacy and efficiency of growing plants with different light spectra.
 
